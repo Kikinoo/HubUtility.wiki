@@ -1,7 +1,3 @@
-[Custom Effects](https://github.com/Mikheull/Cosmo/wiki/Create-Effects) <br>
-[Custom Pets](https://github.com/Mikheull/Cosmo/wiki/Create-Pets) <br>
-[Custom Suits](https://github.com/Mikheull/Cosmo/wiki/Create-Suits) <br>
-[Custom Familiers](https://github.com/Mikheull/Cosmo/wiki/Create-Familiers) <br>
-[Custom Language](https://github.com/Mikheull/Cosmo/wiki/Custom-Language) <br><br>
-[Coins](https://github.com/Mikheull/Cosmo/wiki/coins) <br>
-[Box](https://github.com/Mikheull/Cosmo/wiki/box) <br>
+[Modifier le contour du GUI](https://github.com/Kikinoo/HubUtility/wiki/Modifier-le-contour-d'un-GUI) <br>
+[Ajouter une bannière](https://github.com/Kikinoo/HubUtility/wiki/Ajouter-une-banni%C3%A8re) <br>
+
