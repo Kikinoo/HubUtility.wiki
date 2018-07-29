@@ -5,7 +5,7 @@ Pour cela suivez ces différentes étapes:
 
 # I. Se rendre dans le fichier approprié
 
-Pour rajouter une bannière vous devez vous rendre dans le dossier Chapeaux et ouvrir le fichier correspondant à la catégorie dans lequel vous voulez le placer
+Pour rajouter un chapeau vous devez vous rendre dans le dossier Chapeaux et ouvrir le fichier correspondant à la catégorie dans lequel vous voulez le placer
 
 
 # II. Rajouter une template
@@ -30,7 +30,7 @@ Vous devez récupérez cette template :
     Page: [integer]
     Slot: [integer]</code></pre>
 
-Ensuite vous devez la copier après les bannières déjà créé juste avant les messages.
+Ensuite vous devez la copier après les chapeaux déjà créés juste avant les messages.
 
 
 # III. Modifiez la template
