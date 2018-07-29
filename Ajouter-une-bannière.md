@@ -76,7 +76,7 @@ On obtient donc le code :
         Prix: 500
         Rarete: 1
     Item: black banner
-    Nbt: '<Nbt de la banner>'
+    Nbt: '{BlockEntityTag:{Patterns:[{Color:1,Pattern:"mr"},{Color:0,Pattern:"flo"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:1,Pattern:"mc"},{Color:1,Pattern:"bo"}]}}'
     Page: 1
     Slot: 10</code></pre>
 
