@@ -51,7 +51,7 @@ Vous devez récupérez cette template :
         Name: "[NameBoots]"
         Lore: "[LoreBoots]"
       Page: [IntegerPage]
-      Slot: [IntegerSlot]
+      Slot: [IntegerSlot]</code></pre>
 
 Ensuite vous devez la copier après les costumes déjà créés juste avant les messages.
 
